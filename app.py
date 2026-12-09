@@ -10,7 +10,7 @@ from bikeforecast.model import RIDGE, evaluate, predict
 st.set_page_config(page_title="Bike Rental Demand Forecaster", page_icon="🚲")
 st.title("Bike Rental Demand Forecaster")
 st.write("Estimate tomorrow's system-wide rental count from recent demand and the calendar.")
-st.caption("Capital Bikeshare, Washington, D.C. • Historical portfolio demo, not a live service.")
+st.caption("Capital Bikeshare, Washington, D.C. • Historical portfolio demo, no live data feed.")
 
 
 @st.cache_resource
@@ -55,4 +55,4 @@ with backtest:
     st.caption("MAE is the average absolute miss in rentals per day. RMSE penalizes large misses more strongly.")
     st.line_chart(study.predictions[["Actual", RIDGE]].rename_axis("Date"), y_label="Rentals")
     st.download_button("Download held-out predictions (CSV)", study.predictions.to_csv(index_label="date"), "bike-demand-backtest.csv", "text/csv")
-    st.caption("Weather is omitted; no live feed or deployment. Historical system-wide rentals are not unmet demand.")
+    st.caption("Weather is omitted. This historical demo has no live data feed. Recorded rentals are not unmet demand.")

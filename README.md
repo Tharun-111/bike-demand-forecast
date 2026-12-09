@@ -2,6 +2,8 @@
 
 A small data science project that estimates next-day, system-wide bike rentals using historical Capital Bikeshare data. It compares Ridge regression with two simple forecasts and lets you try a scenario in a Streamlit dashboard.
 
+**[Try the live demo](https://tharun-bike-demand-forecast.onrender.com/)** · This is an interactive historical demo, not a live demand feed. The free host may take a minute to wake up.
+
 ## Run locally
 
 Use Python 3.11 or 3.12. The historical CSV is included, so no API keys or dataset download are needed.
