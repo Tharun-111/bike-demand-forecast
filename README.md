@@ -1,5 +1,7 @@
 # Bike Rental Demand Forecaster
 
+**[Open the Streamlit forecast dashboard](https://tharun-bike-demand-forecast.onrender.com/)** · [Deployed source branch](https://github.com/Tharun-111/bike-demand-forecast/tree/complete-bike-forecast). Historical scenario, not a live forecast. The free web service may take a moment to wake.
+
 A small data science project that estimates next-day, system-wide bike rentals using historical Capital Bikeshare data. It compares Ridge regression with two simple forecasts and lets you try a scenario in a Streamlit dashboard.
 
 ## Run locally
